@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*
+!.env.example
+!.env.example
+
+# Logs
+logs/
+*.log
+server_logs.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ML Models (large files - can regenerate)
+models/*.pkl
+models/metrics.json
+!models/.gitkeep
+
+# Dataset processed
+dataset/processed/*.csv
+dataset/processed/*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
